@@ -1,0 +1,9 @@
+TASK 8 – SALES DASHBOARD INSIGHTS
+
+1. The West region generated the highest sales among all regions.
+
+2. The South region recorded the lowest sales among the four regions.
+
+3. Technology was the highest-performing category with approximately $839.89K in sales.
+
+4. Monthly sales fluctuated significantly, with the highest sales peak occurring around September 2023.
